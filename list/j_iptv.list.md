@@ -1,4 +1,4 @@
-# List for **joevess/IPTV iptv**(Rollback)
+# List for **joevess/IPTV iptv**
 
 > M3U: [j_iptv.m3u](/j_iptv.m3u), TXT: [j_iptv.txt](/txt/j_iptv.txt)
 
@@ -6,4 +6,4 @@
 | --- | ------------ | ---- | ------ |
 
 
-Updated at **Thu Dec 17 2026 18:51:57 GMT+0000 (Coordinated Universal Time)**
+Updated at **Thu Dec 17 2026 23:24:56 GMT+0000 (Coordinated Universal Time)**
